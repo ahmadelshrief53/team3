@@ -1,0 +1,8 @@
+# ORVEX settings
+model:
+  name: "llama3.2:3b"          # Ollama model
+  host: "http://localhost:11434"
+
+network:
+  # Only these addresses may be scanned. Change to your lab range.
+  allowed_ip_range: "192.168.1.0/24"
